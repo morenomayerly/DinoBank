@@ -1,0 +1,6 @@
+@DinoBankAPI_HostAddress = http://localhost:5133
+
+GET {{DinoBankAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
