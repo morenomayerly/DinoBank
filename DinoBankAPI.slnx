@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="DinoBank.Domain/DinoBank.Domain.csproj" />
+  <Project Path="DinoBank.Persistence/DinoBank.Persistence.csproj" />
+  <Project Path="DinoBankAPI/DinoBankAPI.csproj" />
+</Solution>
